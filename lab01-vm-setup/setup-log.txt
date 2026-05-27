@@ -1,4 +1,4 @@
-Lab 1 VM Setup Log
+VM Setup Log
 
 Host OS: Windows
 Virtualization software: Oracle VirtualBox
