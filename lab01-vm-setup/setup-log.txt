@@ -1,0 +1,16 @@
+Lab 1 VM Setup Log
+
+Host OS: Windows
+Virtualization software: Oracle VirtualBox
+Guest OS: Ubuntu Linux
+
+Steps completed:
+1. Installed Oracle VirtualBox on Windows.
+2. Downloaded the Ubuntu ISO.
+3. Created a new Ubuntu virtual machine.
+4. Installed Ubuntu inside the VM.
+5. Updated Ubuntu using sudo apt update and sudo apt upgrade.
+6. Installed tools using:
+   sudo apt install build-essential git python3 python3-pip ruby perl sleuthkit fuse zip sshfs
+7. Verified installed tools with version commands.
+8. Created folders for lab notes and screenshots.
